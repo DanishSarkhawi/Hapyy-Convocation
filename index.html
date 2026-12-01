@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Memory Book</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main>
+        
+<div class="book-scene">
+
+    <div id="book" class="book">
+
+        <!-- Closed front cover -->
+        <div class="sheet cover-sheet">
+            <div class="sheet-front cover-design">
+                <h1 data-editable="cover-title" contenteditable="true">Our Memory Book ❤️</h1>
+                <p data-editable="cover-subtitle" contenteditable="true">Our little forever</p>
+                <span>🌻 💜 🌻</span>
+            </div>
+
+            <div class="sheet-back">
+                <h2 data-editable="coverback-title" contenteditable="true">Our Story</h2>
+                <p data-editable="coverback-text" contenteditable="true">Every moment with you is special.</p>
+            </div>
+        </div>
+
+        <!-- Page 1 -->
+        <div class="sheet memory-sheet">
+            <div class="sheet-front">
+                <h2 data-editable="chapter1-title" contenteditable="true">Chapter 1: Our Beginning</h2>
+
+                <figure>
+                    <img id="image1" alt="Our first memory">
+                    <figcaption data-editable="caption1" contenteditable="true">Our first picture ❤️</figcaption>
+                </figure>
+
+               <div class="photo-controls">
+    <label for="upload1" class="edit-photo-btn">
+        ✏️ Edit Picture
+    </label>
+
+    <input type="file" id="upload1" accept="image/*">
+</div>
+            </div>
+
+            <div class="sheet-back">
+                <h2 data-editable="chapter1-back-title" contenteditable="true">Our Beginning ❤️</h2>
+                <p data-editable="chapter1-back-text" contenteditable="true">This is where our story began...</p>
+            </div>
+        </div>
+
+        <!-- Page 2 -->
+        <div class="sheet memory-sheet">
+            <div class="sheet-front">
+                <h2 data-editable="chapter2-title" contenteditable="true">Chapter 2: Our Adventures</h2>
+
+                <figure>
+                    <img id="image2" alt="Our adventures">
+                    <figcaption data-editable="caption2" contenteditable="true">Our favourite day</figcaption>
+                </figure>
+
+                <div class="photo-controls">
+    <label for="upload2" class="edit-photo-btn">
+        ✏️ Edit Picture
+    </label>
+    <input type="file" id="upload2" accept="image/*">
+</div>
+            </div>
+
+            <div class="sheet-back">
+                <h2 data-editable="chapter2-back-title" contenteditable="true">Our Adventures 🌻</h2>
+                <p data-editable="chapter2-back-text" contenteditable="true">Every adventure is better with you.</p>
+            </div>
+        </div>
+
+        <!-- Page 3 -->
+        <div class="sheet memory-sheet">
+            <div class="sheet-front">
+                <h2 data-editable="chapter3-title" contenteditable="true">Chapter 3: Our Future</h2>
+
+                <figure>
+                    <img id="image3" alt="Our future">
+                    <figcaption data-editable="caption3" contenteditable="true">More memories to come</figcaption>
+                </figure>
+
+                <div class="photo-controls">
+    <label for="upload3" class="edit-photo-btn">
+        ✏️ Edit Picture
+    </label>
+
+    <input type="file" id="upload3" accept="image/*">
+</div>
+            </div>
+
+            <div class="sheet-back">
+                <h2 data-editable="chapter3-back-title" contenteditable="true">To Be Continued... ❤️</h2>
+                <p data-editable="chapter3-back-text" contenteditable="true">Our story is still being written.</p>
+
+                <button class="add-page-btn" type="button">
+        ➕ Add New Page
+    </button>
+            </div>
+        </div>
+
+        <!-- Back cover -->
+        <div class="back-cover"></div>
+
+    </div>
+</div>
+
+<nav aria-label="Book navigation">
+    <button id="prevBtn" type="button">
+        Previous Page
+    </button>
+
+    <span id="pageNumber">Cover</span>
+
+    <button id="nextBtn" type="button">
+        Next Page
+    </button>
+</nav>
+
+
+    </main>
+
+ <audio id="backgroundMusic" loop preload="auto">
+    <source src="music/BTS Jungkook (ì _êµ_) 'Still With You' Lyrics.mp3" type="audio/mpeg">
+
+</audio>   
+<script src="function.js"></script>
+</body>
+</html>
